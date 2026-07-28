@@ -1,0 +1,94 @@
+---
+title: "Vobet Cryptocurrency Deposits and Withdrawals Guide"
+sidebarTitle: "Crypto"
+description: "How to deposit and withdraw using Bitcoin, Ethereum, and USDT on Vobet. Includes wallet addresses, network fees, confirmation times, and security tips."
+---
+
+Vobet accepts deposits and withdrawals in Bitcoin (BTC), Ethereum (ETH), and Tether (USDT), as well as several other major cryptocurrencies. Crypto transactions offer higher deposit limits and greater privacy compared to other methods, making them a popular choice for high-volume players.
+
+## Supported Cryptocurrencies
+
+| Currency | Symbol | Network |
+|---|---|---|
+| Bitcoin | BTC | Bitcoin |
+| Ethereum | ETH | ERC-20 |
+| Tether | USDT | ERC-20 |
+| Litecoin | LTC | Litecoin |
+| Cardano | ADA | Cardano |
+
+<Note>
+  Each deposit generates a new unique wallet address. Do not reuse old addresses — funds sent to a previously used address may not be credited automatically. Always copy a fresh address for every transaction.
+</Note>
+
+## Deposit via Cryptocurrency
+
+<Steps>
+  <Step title="Open the deposit screen">
+    Click **Depositar** in the top navigation menu and select **Criptomoedas**.
+  </Step>
+  <Step title="Choose your currency">
+    Select the cryptocurrency you want to send (for example, BTC, ETH, or USDT).
+  </Step>
+  <Step title="Copy your wallet address or scan the QR code">
+    Vobet displays a unique wallet address and QR code for this deposit. Copy the full address carefully or scan the QR code with your crypto wallet app.
+  </Step>
+  <Step title="Send from your wallet">
+    Open your crypto wallet and send the desired amount to the Vobet wallet address. Make sure you select the correct network.
+  </Step>
+  <Step title="Wait for network confirmations">
+    Vobet credits your balance once the required confirmations are reached:
+    - **BTC:** 2 confirmations (~20 minutes)
+    - **ETH / USDT (ERC-20):** 12 confirmations (~3 minutes)
+    - **LTC:** 6 confirmations (~15 minutes)
+    - **ADA:** 15 confirmations (~5 minutes)
+  </Step>
+  <Step title="Balance updated">
+    Once confirmed, your Vobet balance updates automatically. No action is needed on your part.
+  </Step>
+</Steps>
+
+## Withdrawal via Cryptocurrency
+
+<Steps>
+  <Step title="Open the withdrawal screen">
+    Click **Sacar** in the top navigation menu and select **Criptomoedas**.
+  </Step>
+  <Step title="Choose your currency and enter your wallet address">
+    Select the cryptocurrency you want to receive and paste your external wallet address. Double-check every character before proceeding.
+  </Step>
+  <Step title="Enter the withdrawal amount">
+    Enter the amount you wish to withdraw. The minimum withdrawal is the equivalent of R$100.
+  </Step>
+  <Step title="Review the fee and net amount">
+    A 1% fee applies to all crypto withdrawals. The screen shows the fee amount and the net value you will receive — confirm both before proceeding.
+  </Step>
+  <Step title="Confirm the withdrawal">
+    Submit the withdrawal request. Processing is completed within 1 hour, after which the transaction is broadcast to the blockchain.
+  </Step>
+</Steps>
+
+<Warning>
+  Always double-check the wallet address before confirming a withdrawal. Cryptocurrency transactions are irreversible — sending funds to the wrong address results in permanent loss, and Vobet cannot recover them. Never send to an address on a different network (for example, do not send USDT on the TRC-20 network to a Vobet ERC-20 address).
+</Warning>
+
+## Limits and Fees
+
+| Transaction | Minimum | Maximum | Fee |
+|---|---|---|---|
+| Deposit | R$100 equivalent | R$20,000 | 1% |
+| Withdrawal | R$100 equivalent | R$20,000 | 1% |
+
+## Exchange Rate
+
+Vobet converts your cryptocurrency to BRL at the market rate displayed at the **time your deposit is confirmed on-chain**. The rate is sourced from a major price feed and is shown on the deposit confirmation screen. Exchange rates fluctuate — the BRL value credited may differ slightly from the amount at the time you initiated the transfer.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="My transaction hasn't been confirmed after 2 hours">
+    Open a blockchain explorer (such as blockchain.com for BTC or etherscan.io for ETH/USDT) and search for your transaction hash (TXID). If the transaction shows as confirmed on-chain but your Vobet balance has not updated, contact our support team and provide the **TXID** and the wallet address you sent from. We will locate the transaction and credit your account manually.
+  </Accordion>
+  <Accordion title="I sent USDT on the wrong network (e.g., TRC-20 instead of ERC-20)">
+    Contact Vobet support immediately via live chat and provide your TXID and the network you used. Recovery of funds sent on an unsupported network may be possible in some cases but is not guaranteed, and a recovery fee may apply. To avoid this, always verify the network before sending.
+  </Accordion>
+</AccordionGroup>

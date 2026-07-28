@@ -1,0 +1,101 @@
+{
+  "projectType": "saas",
+  "projectName": "Vobet",
+  "projectDescription": "Vobet is a Brazilian online sports betting and casino platform offering sports wagering, live casino games, slots, and fast PIX payments.",
+  "theme": "almond",
+  "primaryColor": "#1A56DB",
+  "lightColor": "#3B82F6",
+  "darkColor": "#1E40AF",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Help Center",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "getting-started/account-registration",
+              "getting-started/account-verification",
+              "getting-started/login-security"
+            ]
+          },
+          {
+            "group": "Deposits & Withdrawals",
+            "pages": [
+              "payments/overview",
+              "payments/pix",
+              "payments/credit-card",
+              "payments/cryptocurrency",
+              "payments/bank-transfer"
+            ]
+          },
+          {
+            "group": "Sports Betting",
+            "pages": [
+              "sports/how-to-bet",
+              "sports/live-betting",
+              "sports/cash-out",
+              "sports/bet-types"
+            ]
+          },
+          {
+            "group": "Casino & Games",
+            "pages": [
+              "casino/slots",
+              "casino/live-casino",
+              "casino/responsible-gaming"
+            ]
+          },
+          {
+            "group": "Bonuses & Promotions",
+            "pages": [
+              "promotions/welcome-bonus",
+              "promotions/vip-program",
+              "promotions/terms"
+            ]
+          },
+          {
+            "group": "Account & Security",
+            "pages": [
+              "account/profile-settings",
+              "account/two-factor-auth",
+              "account/limits-and-controls",
+              "account/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Sports betting on 40+ modalities including football, basketball, tennis, and e-sports",
+    "Live betting with real-time odds updates",
+    "Cash out — close bets before the event ends",
+    "Accumulator (múltiplas) bets with combo boosts",
+    "Live casino with 80+ tables and Brazilian dealers",
+    "Slots library with 320+ games from top providers",
+    "PIX instant deposits and withdrawals (under 3 minutes)",
+    "Credit card, cryptocurrency, and bank transfer support",
+    "Welcome bonus up to R$5,000 + 100 free spins",
+    "VIP program with Gold, Platinum, and Diamond tiers",
+    "Two-factor authentication (2FA) for account security",
+    "24/7 live chat, email, and WhatsApp VIP support"
+  ],
+  "publicApiSurface": [
+    "Account registration and KYC verification",
+    "Login with 2FA (Google Authenticator / SMS)",
+    "PIX deposit and withdrawal",
+    "Credit card deposit (Visa, Mastercard, Elo)",
+    "Cryptocurrency deposit/withdrawal (BTC, ETH, USDT)",
+    "Pre-match sports betting",
+    "Live (in-play) betting",
+    "Cash out (full and partial)",
+    "Accumulator / múltiplas bets",
+    "Slots and live casino gameplay",
+    "Welcome bonus claim and rollover tracking",
+    "VIP tier management",
+    "Responsible gaming limits (deposit, loss, session)",
+    "24/7 live chat support"
+  ]
+}

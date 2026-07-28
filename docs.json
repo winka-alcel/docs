@@ -1,0 +1,96 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "Vobet",
+  "colors": {
+    "primary": "#1A56DB",
+    "light": "#3B82F6",
+    "dark": "#1E40AF"
+  },
+  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:suporte@vobet.com.br"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Play Now",
+      "href": "https://vobet.com.br"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Help Center",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "getting-started/account-registration",
+              "getting-started/account-verification",
+              "getting-started/login-security"
+            ]
+          },
+          {
+            "group": "Deposits & Withdrawals",
+            "pages": [
+              "payments/overview",
+              "payments/pix",
+              "payments/credit-card",
+              "payments/cryptocurrency",
+              "payments/bank-transfer"
+            ]
+          },
+          {
+            "group": "Sports Betting",
+            "pages": [
+              "sports/how-to-bet",
+              "sports/live-betting",
+              "sports/cash-out",
+              "sports/bet-types"
+            ]
+          },
+          {
+            "group": "Casino & Games",
+            "pages": [
+              "casino/slots",
+              "casino/live-casino",
+              "casino/responsible-gaming"
+            ]
+          },
+          {
+            "group": "Bonuses & Promotions",
+            "pages": [
+              "promotions/welcome-bonus",
+              "promotions/vip-program",
+              "promotions/terms"
+            ]
+          },
+          {
+            "group": "Account & Security",
+            "pages": [
+              "account/profile-settings",
+              "account/two-factor-auth",
+              "account/limits-and-controls",
+              "account/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/vobet",
+      "instagram": "https://instagram.com/vobet"
+    }
+  }
+}

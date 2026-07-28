@@ -1,0 +1,107 @@
+---
+title: "Enable Two-Factor Authentication (2FA) on Your Account"
+sidebarTitle: "2FA"
+description: "How to set up two-factor authentication (2FA) on Vobet using Google Authenticator or SMS to protect your account from unauthorised access."
+---
+
+Two-factor authentication (2FA) adds a second layer of security to your Vobet login. Even if someone obtains your password, they cannot access your account without the second factor. Vobet supports both **Google Authenticator** and **SMS codes**, so you can choose the method that best suits you.
+
+## Why Enable 2FA
+
+Enabling 2FA protects your account against:
+
+- **Phishing attacks** — stolen passwords cannot be used alone to log in
+- **Data breaches** — if your credentials appear in a leaked database, your account stays safe
+- **Unauthorised access** — anyone who tries to log in from an unrecognised device is blocked at the second step
+- **SIM-swap fraud** — using an authenticator app eliminates reliance on your phone number
+
+2FA is recommended for all accounts and is **mandatory for withdrawals above R$5,000**.
+
+## Set Up with Google Authenticator
+
+<Steps>
+  <Step title="Download Google Authenticator">
+    Install the **Google Authenticator** app on your smartphone from the [iOS App Store](https://apps.apple.com) or [Google Play](https://play.google.com).
+  </Step>
+  <Step title="Open Two-Factor Authentication Settings">
+    Log in to Vobet and navigate to **My Account → Security → Two-Factor Authentication**.
+  </Step>
+  <Step title="Select Authenticator App">
+    Choose **Authenticator App** as your 2FA method.
+  </Step>
+  <Step title="Scan the QR Code">
+    A QR code will appear on screen. Open Google Authenticator on your phone, tap the **+** button, then tap **Scan a QR code** and point your camera at the code.
+  </Step>
+  <Step title="Enter the Confirmation Code">
+    Google Authenticator will immediately begin generating 6-digit codes that refresh every 30 seconds. Enter the current code on the Vobet setup screen to confirm the link is working.
+  </Step>
+  <Step title="Save Your Backup Codes">
+    Vobet will display 10 single-use backup codes. Copy or print these and store them somewhere safe offline — away from your phone and computer.
+  </Step>
+  <Step title="2FA Is Now Active">
+    Setup is complete. From this point forward, you will be prompted for a 6-digit authenticator code each time you log in.
+  </Step>
+</Steps>
+
+## Set Up with SMS
+
+<Steps>
+  <Step title="Open Two-Factor Authentication Settings">
+    Go to **My Account → Security → Two-Factor Authentication**.
+  </Step>
+  <Step title="Select SMS">
+    Choose **SMS** as your preferred 2FA method.
+  </Step>
+  <Step title="Confirm Your Phone Number">
+    Verify that the phone number shown is correct. If it needs updating, go to **Profile Settings** first and update it there.
+  </Step>
+  <Step title="Request the Code">
+    Click **Send Code**. A 6-digit verification code will be sent to your registered number within a few seconds.
+  </Step>
+  <Step title="Enter the Code to Activate">
+    Type the code into the field on screen and click **Confirm**. SMS 2FA is now active on your account.
+  </Step>
+</Steps>
+
+## Logging In with 2FA
+
+After you enter your email and password on the login screen, Vobet will prompt you for your second factor:
+
+1. Open **Google Authenticator** on your phone (or check your SMS inbox).
+2. Find the current 6-digit code for Vobet.
+3. Enter the code in the prompt on screen.
+4. Click **Verify** to complete the login.
+
+Each code is valid for **30 seconds**. If the code expires before you submit it, wait for the next one to generate and use that instead.
+
+## Backup Codes
+
+When you set up 2FA, Vobet generates **10 single-use backup codes**. Each code can only be used once and is consumed after use. Use a backup code if you ever lose access to your phone and cannot generate or receive a 2FA code.
+
+To view or regenerate your backup codes, go to **My Account → Security → Two-Factor Authentication → Backup Codes**.
+
+<Warning>
+  If you lose access to your 2FA device and do not have your backup codes, account recovery requires full identity verification and can take **2–5 business days**. Store your backup codes safely — treat them with the same care as your password.
+</Warning>
+
+## Disabling 2FA
+
+<Steps>
+  <Step title="Navigate to the Setting">
+    Go to **My Account → Security → Two-Factor Authentication** and click **Disable**.
+  </Step>
+  <Step title="Confirm Your Identity">
+    Enter your current account password and a valid 2FA code to confirm you authorise the change.
+  </Step>
+  <Step title="2FA Is Removed">
+    Two-factor authentication is now disabled. You can re-enable it at any time from the same menu.
+  </Step>
+</Steps>
+
+<Note>
+  Disabling 2FA reduces the security of your account and means your password is the only barrier to access. Vobet strongly recommends keeping 2FA enabled at all times.
+</Note>
+
+<Tip>
+  Use the **Google Authenticator app** rather than SMS wherever possible. The app generates codes locally on your device — it works without mobile signal or internet, and it is not vulnerable to SIM-swap attacks, where a bad actor fraudulently transfers your phone number to a new SIM card.
+</Tip>
